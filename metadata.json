@@ -1,0 +1,7 @@
+{
+  "name": "Al Moneer Optician AI Stylist New design",
+  "description": "A high-end AI fashion consultant that analyzes your face and curates the perfect eyewear.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
